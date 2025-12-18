@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="ريفانس المالية هي منصة رائدة تقدم حلولاً تمويلية مبتكرة، وإدارة للديون، واستشارات مالية متخصصة في المملكة العربية السعودية لمساعدة الأفراد على تحقيق الاستقرار المالي." />
+    <meta name="keywords" content="ريفانس المالية, حلول تمويلية, إعفاء تمويلي, إدارة الديون, استشارات مالية, سمة, سداد مديونيات, قروض السعودية, Rifans Financial, Saudi Finance, Debt Management" />
+    <meta name="author" content="ريفانس المالية" />
+    
+    <title>ريفانس المالية | المنصة المتخصصة للحلول المالية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              brand: '#22042C',
+              'brand-soft': '#3B0E49',
+              gold: '#C7A969',
+              'gold-light': '#f5e5b0',
+              muted: '#7A7288',
+              'bg-page': '#F5F4FA',
+              'dark-bg': '#06010a',
+              'dark-card': '#0f0216',
+            },
+            fontFamily: {
+              sans: ['Tajawal', 'sans-serif'],
+            },
+            backgroundImage: {
+              'card-gradient': 'linear-gradient(180deg, #FFFFFF 0%, #F9F6FF 100%)',
+              'gold-gradient': 'linear-gradient(135deg, #C7A969, #f5e5b0)',
+              'story-gradient': 'linear-gradient(180deg, #FFFDF7 0%, #FFF4E6 100%)',
+              'footer-gradient': 'linear-gradient(180deg, rgba(255,253,245,1) 0%, rgba(252,248,235,1) 35%, rgba(247,239,212,1) 70%, rgba(243,229,188,1) 100%)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* منع التكبير والتمرير الأفقي بشكل جذري */
+      html, body {
+        overflow-x: hidden !important;
+        width: 100% !important;
+        max-width: 100vw !important;
+        position: relative;
+        margin: 0;
+        padding: 0;
+        /* منع حركات اللمس العرضية والتكبير بالقرص */
+        touch-action: pan-y !important; 
+        -webkit-text-size-adjust: 100%;
+        overscroll-behavior-x: none;
+      }
+      
+      #root {
+        width: 100%;
+        max-width: 100vw;
+        overflow-x: hidden;
+        position: relative;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 80px;
+      }
+
+      /* استثناء الحاويات التي تتطلب تمرير أفقي داخلي */
+      .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+          touch-action: pan-x !important; 
+      }
+      .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      
+      /* تحسين استجابة الصور والفيديوهات */
+      img, video {
+        max-width: 100%;
+        height: auto;
+      }
+
+      /* تأثيرات الحركة */
+      @keyframes rf-pulse {
+        0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(199,169,105,0.9); }
+        70% { transform: scale(1.4); box-shadow: 0 0 0 8px rgba(199,169,105,0); }
+        100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(199,169,105,0); }
+      }
+      .animate-rf-pulse {
+        animation: rf-pulse 1.4s infinite;
+      }
+
+      @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+      .animate-marquee {
+        animation: marquee 35s linear infinite;
+        width: max-content;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "html2canvas": "https://esm.sh/html2canvas@^1.4.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-[#F9F8FC] dark:bg-[#06010a] antialiased text-brand selection:bg-gold selection:text-white transition-colors duration-300">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
